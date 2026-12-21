@@ -1,0 +1,183 @@
+% Journal Club Schedule 2027 -- QUANCOM DTU, Universite du Luxembourg
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=1.2cm]{geometry}
+\usepackage{graphicx}
+\usepackage[absolute,overlay]{textpos} % place logos at fixed page positions
+\usepackage[table]{xcolor}
+\usepackage{array,tabularx,booktabs}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+% textpos setup: coordinate system starts at the top-left of the physical page
+\setlength{\TPHorizModule}{1mm}
+\setlength{\TPVertModule}{1mm}
+\textblockorigin{0mm}{0mm}
+
+% Colours from the original document
+\definecolor{heading}{HTML}{1A365D}   % title and section headings
+\definecolor{linkblue}{HTML}{1155CC}  % e-mail link
+\definecolor{placeholder}{HTML}{E8EAED} % shading of "to be announced" fields
+\definecolor{rulegrey}{HTML}{E2E8F0}  % table rules
+\definecolor{teal}{HTML}{008080}      % "Available" status
+\definecolor{statusred}{HTML}{C53030} % "Confirmed" status
+\definecolor{statusviolet}{HTML}{7E3AF2} % "Tentative" status
+
+\newcommand{\statusavailable}{\textcolor{teal}{Available}}
+\newcommand{\statusconfirmed}{\textcolor{statusred}{Confirmed}}
+\newcommand{\statustentative}{\textcolor{statusviolet}{Tentative}}
+
+\titleformat{\section}{\Large\bfseries\color{heading}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0.5\baselineskip}{0.15\baselineskip}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\pagestyle{empty}
+
+% Place logos in the page corners (top-left and top-right)
+\newcommand{\placelogos}{%
+  \begin{textblock*}{60mm}(12mm,6mm)
+    \includegraphics[height=1.4cm,keepaspectratio]{universite-du-luxembourg-logo.jpg}%
+  \end{textblock*}%
+  \begin{textblock*}{60mm}(\dimexpr\paperwidth-12mm-60mm\relax,6mm)
+    \hfill\includegraphics[height=0.85cm,keepaspectratio]{FNR_LOGO.png}%
+  \end{textblock*}%
+}
+
+% A field that is still open: grey box, as in the original
+\newcommand{\tbd}[1]{\colorbox{placeholder}{\strut #1}}
+% Separator line (the "=====" lines of the original)
+\newcommand{\separator}{\par\vspace{0pt}\noindent\textcolor{heading}{\rule{\textwidth}{0.6pt}}\par\vspace{0pt}}
+
+\begin{document}
+\placelogos
+\vspace*{1.6cm}
+
+{\fontsize{24}{28}\selectfont\bfseries\color{heading} Journal Club Schedule-2027\par}
+
+\vspace{0.4 cm}
+
+\textbf{Doctoral Training Unit (DTU):} Quantum Dynamics in Condensed Matter (QUANCOM)\\[2pt]
+\textbf{Funding Agency:} Luxembourg National Research Fund (FNR)\\[2pt]
+\textbf{Hosting Institute:} Universit\'e du Luxembourg, Luxembourg\\[2pt]
+\textbf{Term:} Jan 2027 -- Dec 2027
+
+\vspace{0.4 cm}
+
+\textbf{Journal Club Coordinator:} Nilanjan SASMAL,\\
+\textbf{email:} \href{mailto:nilanjan.sasmal@uni.lu}{\textcolor{linkblue}{\textit{nilanjan.sasmal@uni.lu}}},
+\textbf{office:} BRB 1.15, Limpertsberg Campus, Universit\'e du Luxembourg
+
+\vspace{0.2 cm}
+
+\section*{Information for Presenters}
+
+\vspace{0.2 cm}
+
+\begin{itemize}[leftmargin=1.5em, itemsep=4pt]
+  \item \textbf{Title \& Abstract:} Please send the final title and abstract at least 7 days prior to your scheduled talk.
+  \item \textbf{Format:} Presentations are scheduled for 40 minutes, followed by 20 minutes of open discussion and Q\&A.
+  \item \textbf{Booking Slots:} To claim an available slot, please contact the journal club coordinator.
+\end{itemize}
+\vspace{0.2 cm}
+\hrule 
+\separator
+
+\section*{Schedule Overview}
+
+{\arrayrulecolor{rulegrey}%
+\renewcommand{\arraystretch}{1.05}%
+\small
+\begin{tabularx}{\textwidth}{@{}l l l >{\raggedright\arraybackslash}X l l@{}}
+  \toprule
+  \textbf{Date} & \textbf{Time} & \textbf{Presenter} & \textbf{Title / Paper} & \textbf{Location} & \textbf{Status} \\
+  \midrule
+  18 Jan & 10:15 & Tom Menei & \tbd{To be announced} & \tbd{To be decided} & \statusconfirmed \\ \midrule
+        02 Feb & 14:00 & Lokesh Tater          & \tbd{To be announced} & \tbd{To be decided} & \statustentative \\ \midrule
+        22 Feb & 14:00 &           & \tbd{To be announced} & \tbd{To be decided} & \statusavailable \\ \midrule
+        17 Mar & 14:00 &           & \tbd{To be announced} & \tbd{To be decided} & \statusavailable \\ \midrule
+        05 Apr & 14:00 &           & \tbd{To be announced} & \tbd{To be decided} & \statusavailable \\ \midrule
+        28 Apr & 14:00 &           & \tbd{To be announced} & \tbd{To be decided} & \statusavailable \\ \midrule
+        19 May & 14:00 &           & \tbd{To be announced} & \tbd{To be decided} & \statusavailable \\ \midrule
+        07 Jun & 14:00 &           & \tbd{To be announced} & \tbd{To be decided} & \statusavailable \\ \midrule
+        01 Jul & 14:00 &           & \tbd{To be announced} & \tbd{To be decided} & \statusavailable \\ \midrule
+        02 Aug & 14:00 &           & \tbd{To be announced} & \tbd{To be decided} & \statusavailable \\ \midrule
+        15 Sep & 14:00 &           & \tbd{To be announced} & \tbd{To be decided} & \statusavailable \\ \midrule
+        02 Oct & 14:00 &           & \tbd{To be announced} & \tbd{To be decided} & \statusavailable \\ \midrule
+        02 Nov& 14:00 &           & \tbd{To be announced} & \tbd{To be decided} & \statusavailable \\  \midrule
+        02 Dec & 14:00 &           & \tbd{To be announced} & \tbd{To be decided} & \statusavailable \\ 
+  \bottomrule
+\end{tabularx}}
+
+\vspace{0.2 cm}
+\hrule
+\separator
+
+\newpage
+\section*{List of Abstracts}
+\begin{enumerate}[leftmargin=*,label=\arabic*.]
+  \item \hyperref[abs:tom]{\textbf{Tom Menei}} --- \emph{\tbd{Title}} \dotfill \pageref{abs:tom}
+  \item \hyperref[abs:nilanjan]{\textbf{Lokesh Tater}} --- \emph{\tbd{Title}} \dotfill \pageref{abs:nilanjan}
+  \item \hyperref[abs:lokesh]{\textbf{Nilanjan Sasmal}} --- \emph{\tbd{Title}} \dotfill \pageref{abs:lokesh}
+  \item \hyperref[abs:guido]{\textbf{Guido Di Paola}} --- \emph{\tbd{Title}} \dotfill \pageref{abs:guido}
+  \item \hyperref[abs:rashmi]{\textbf{Rashmi Sharma}} --- \emph{\tbd{Title}} \dotfill \pageref{abs:rashmi}
+  \item \hyperref[abs:norair]{\textbf{Norair Asriian}} --- \emph{\tbd{Title}} \dotfill \pageref{abs:norair}
+  \item \hyperref[abs:swayam]{\textbf{Swayam Panda}} --- \emph{\tbd{Title}} \dotfill \pageref{abs:swayam}
+  \item \hyperref[abs:maximilian]{\textbf{Maximilian Meyer Moelleringhof}} --- \emph{\tbd{Title}} \dotfill \pageref{abs:maximilian}
+\end{enumerate}
+
+\newpage
+\phantomsection\label{abs:tom}
+\textbf{1. Tom Menei}\\
+\emph{\tbd{Title}}
+
+
+\newpage
+\phantomsection\label{abs:nilanjan}
+\textbf{2. Lokesh Tater}\\
+\emph{\tbd{Title}}
+
+
+\newpage
+\phantomsection\label{abs:lokesh}
+\textbf{3. Nilanjan Sasmal}\\
+\emph{\tbd{Title}}
+
+
+\newpage
+\phantomsection\label{abs:guido}
+\textbf{4. Guido Di Paola}\\
+\emph{\tbd{Title}}
+
+
+\newpage
+\phantomsection\label{abs:rashmi}
+\textbf{5. Rashmi Sharma}\\
+\emph{\tbd{Title}}
+
+
+\newpage
+\phantomsection\label{abs:norair}
+\textbf{6. Norair Asriian}\\
+\emph{\tbd{Title}}
+
+
+\newpage
+\phantomsection\label{abs:swayam}
+\textbf{7. Swayam Panda}\\
+\emph{\tbd{Title}}
+
+
+\newpage
+\phantomsection\label{abs:maximilian}
+\textbf{8. Maximilian Meyer Moelleringhof}\\
+\emph{\tbd{Title}}
+
+
+\newpage
+
+
+\end{document}
